@@ -41,8 +41,8 @@
 
 <!-- START_REPOS -->
 <div align="center">
-  <a href="https://github.com/allangaiteir00/gateflow">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=allangaiteir00&repo=gateflow&theme=tokyonight" />
+  <a href="https://github.com/allangaiteir00/yuni-plugin">
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=allangaiteir00&repo=yuni-plugin&theme=tokyonight" />
   </a>
   <a href="https://github.com/allangaiteir00/tbn-spy-busca-message">
     <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=allangaiteir00&repo=tbn-spy-busca-message&theme=tokyonight" />
